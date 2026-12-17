@@ -1,4 +1,4 @@
-# Hi there, I'm กิติพัฒน์ ทองพุ่ม 👋
+# Hi there, I'm กิติพัฒน์ ทองพุ่ม 
 
 **Developer | DevOps Learner**
 
